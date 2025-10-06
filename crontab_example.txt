@@ -1,0 +1,29 @@
+# Cryptocurrency Monitoring System - Cron Job Examples
+# 
+# To set up the cron job, run: crontab -e
+# Then add one of the following lines:
+
+# Run every 15 minutes (recommended)
+*/15 * * * * cd /home/ubuntu/sidd-personal/crypto_monitor && /usr/bin/python3 crypto_monitor.py >> /var/log/crypto_monitor.log 2>&1
+
+# Run every 5 minutes (more frequent monitoring)
+*/5 * * * * cd /home/ubuntu/sidd-personal/crypto_monitor && /usr/bin/python3 crypto_monitor.py >> /var/log/crypto_monitor.log 2>&1
+
+# Run every hour (less frequent monitoring)
+0 * * * * cd /home/ubuntu/sidd-personal/crypto_monitor && /usr/bin/python3 crypto_monitor.py >> /var/log/crypto_monitor.log 2>&1
+
+# Run with verbose logging (for debugging)
+*/15 * * * * cd /home/ubuntu/sidd-personal/crypto_monitor && /usr/bin/python3 crypto_monitor.py --verbose >> /var/log/crypto_monitor.log 2>&1
+
+# Run with mock data (for testing)
+*/15 * * * * cd /home/ubuntu/sidd-personal/crypto_monitor && /usr/bin/python3 crypto_monitor.py --mock >> /var/log/crypto_monitor.log 2>&1
+
+# Clean up old data weekly (every Sunday at 2 AM)
+0 2 * * 0 cd /home/ubuntu/sidd-personal/crypto_monitor && /usr/bin/python3 crypto_monitor.py --cleanup >> /var/log/crypto_monitor.log 2>&1
+
+# Notes:
+# - Adjust the path to match your actual installation directory
+# - The log file will be created automatically
+# - Use --verbose for detailed logging during setup/testing
+# - Use --mock for testing without API calls
+# - The system will create its own log files in the logs/ directory

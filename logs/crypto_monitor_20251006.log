@@ -1,0 +1,114 @@
+2025-10-06 05:43:25 - __main__ - INFO - Starting Flask web application...
+2025-10-06 05:43:25 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.122.222:5000
+2025-10-06 05:43:25 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-06 05:43:25 - werkzeug - INFO -  * Restarting with stat
+2025-10-06 05:43:27 - __main__ - INFO - Starting Flask web application...
+2025-10-06 05:43:27 - werkzeug - WARNING -  * Debugger is active!
+2025-10-06 05:43:27 - werkzeug - INFO -  * Debugger PIN: 134-410-391
+2025-10-06 05:43:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:35] "GET / HTTP/1.1" 200 -
+2025-10-06 05:43:36 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:36] "GET /static/css/dashboard.css HTTP/1.1" 200 -
+2025-10-06 05:43:36 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:36] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+2025-10-06 05:43:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-06 05:43:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:37] "GET /socket.io/?EIO=4&transport=polling&t=Pcu2_cr HTTP/1.1" 200 -
+2025-10-06 05:43:37 - database.connection - INFO - Database connection established successfully
+2025-10-06 05:43:37 - database.connection - INFO - Database connection established successfully
+2025-10-06 05:43:37 - database.connection - INFO - Database connection established successfully
+2025-10-06 05:43:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:37] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 05:43:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:37] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 05:43:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:37] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 05:43:37 - __main__ - INFO - Client connected to WebSocket
+2025-10-06 05:43:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:37] "POST /socket.io/?EIO=4&transport=polling&t=Pcu2_nj&sid=EJGRdXFoRcmqBcunAAAA HTTP/1.1" 200 -
+2025-10-06 05:43:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:37] "GET /socket.io/?EIO=4&transport=polling&t=Pcu2_nn&sid=EJGRdXFoRcmqBcunAAAA HTTP/1.1" 200 -
+2025-10-06 05:43:38 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:43:38] "GET /socket.io/?EIO=4&transport=polling&t=Pcu2_yV&sid=EJGRdXFoRcmqBcunAAAA HTTP/1.1" 200 -
+2025-10-06 05:44:07 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:44:07] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 05:44:07 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:44:07] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 05:44:07 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:44:07] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 05:44:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:44:37] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 05:44:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:44:37] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 05:44:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:44:37] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 05:45:07 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:07] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 05:45:07 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:07] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 05:45:07 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:07] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 05:45:12 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:12] "GET / HTTP/1.1" 200 -
+2025-10-06 05:45:12 - __main__ - INFO - Client disconnected from WebSocket
+2025-10-06 05:45:12 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:12] "GET /socket.io/?EIO=4&transport=websocket&sid=EJGRdXFoRcmqBcunAAAA HTTP/1.1" 200 -
+2025-10-06 05:45:12 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:12] "[36mGET /static/css/dashboard.css HTTP/1.1[0m" 304 -
+2025-10-06 05:45:13 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:13] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2025-10-06 05:45:14 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:14] "GET /socket.io/?EIO=4&transport=polling&t=Pcu3NEQ HTTP/1.1" 200 -
+2025-10-06 05:45:14 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:14] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 05:45:14 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:14] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 05:45:14 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:14] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 05:45:14 - __main__ - INFO - Client connected to WebSocket
+2025-10-06 05:45:14 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:14] "POST /socket.io/?EIO=4&transport=polling&t=Pcu3NP5&sid=S0PsaPQti0pCHCNyAAAC HTTP/1.1" 200 -
+2025-10-06 05:45:14 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:14] "GET /socket.io/?EIO=4&transport=polling&t=Pcu3NP6&sid=S0PsaPQti0pCHCNyAAAC HTTP/1.1" 200 -
+2025-10-06 05:45:15 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:15] "GET /socket.io/?EIO=4&transport=polling&t=Pcu3NZp&sid=S0PsaPQti0pCHCNyAAAC HTTP/1.1" 200 -
+2025-10-06 05:45:37 - __main__ - INFO - Client disconnected from WebSocket
+2025-10-06 05:45:37 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 05:45:37] "GET /socket.io/?EIO=4&transport=websocket&sid=S0PsaPQti0pCHCNyAAAC HTTP/1.1" 200 -
+2025-10-06 06:27:03 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:03] "GET / HTTP/1.1" 200 -
+2025-10-06 06:27:04 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:04] "[36mGET /static/css/dashboard.css HTTP/1.1[0m" 304 -
+2025-10-06 06:27:04 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:04] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2025-10-06 06:27:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:05] "GET /socket.io/?EIO=4&transport=polling&t=PcuCyOC HTTP/1.1" 200 -
+2025-10-06 06:27:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:27:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:27:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:27:06 - __main__ - INFO - Client connected to WebSocket
+2025-10-06 06:27:06 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:06] "POST /socket.io/?EIO=4&transport=polling&t=PcuCyYz&sid=G7IZvmh1V_i6tGgLAAAE HTTP/1.1" 200 -
+2025-10-06 06:27:06 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:06] "GET /socket.io/?EIO=4&transport=polling&t=PcuCyZ0&sid=G7IZvmh1V_i6tGgLAAAE HTTP/1.1" 200 -
+2025-10-06 06:27:06 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:06] "GET /socket.io/?EIO=4&transport=polling&t=PcuCyjs&sid=G7IZvmh1V_i6tGgLAAAE HTTP/1.1" 200 -
+2025-10-06 06:27:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:27:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:27:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:27:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:28:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:28:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:28:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:28:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:28:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:28:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:28:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:28:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:28:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:28:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:28:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:28:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:29:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:29:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:29:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:29:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:29:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:29:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:29:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:29:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:29:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:29:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:29:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:29:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:30:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:30:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:30:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:30:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:30:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:30:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:30:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:30:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:30:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:30:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:30:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:30:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:31:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:31:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:31:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:31:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:31:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:31:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:31:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:31:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:31:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:31:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:31:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:31:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:32:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:32:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:32:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:32:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:32:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:32:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:32:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:32:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:32:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:32:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:32:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:32:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:33:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:33:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:33:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:33:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:33:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:33:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:33:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:33:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:33:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:33:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:33:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:33:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:34:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:34:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:34:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:34:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:34:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:34:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:34:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:34:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:34:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:34:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:34:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:34:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:35:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:35:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:35:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:35:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:35:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:35:05] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:35:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:35:35] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:35:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:35:35] "GET /api/market-sentiment HTTP/1.1" 200 -
+2025-10-06 06:35:35 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:35:35] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:36:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:36:05] "GET /api/alerts?hours=24 HTTP/1.1" 200 -
+2025-10-06 06:36:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:36:05] "GET /api/latest-prices HTTP/1.1" 200 -
+2025-10-06 06:36:05 - werkzeug - INFO - 127.0.0.1 - - [06/Oct/2025 06:36:05] "GET /api/market-sentiment HTTP/1.1" 200 -

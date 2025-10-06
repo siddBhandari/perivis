@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Monitor Dashboard</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/dashboard.css') }}" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-chart-line"></i> Crypto Monitor Dashboard</h1>
+                <div class="header-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Market Sentiment:</span>
+                        <span id="market-sentiment" class="sentiment-bullish">Loading...</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Last Update:</span>
+                        <span id="last-update">Loading...</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Active Alerts:</span>
+                        <span id="alert-count" class="alert-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Alert Banner -->
+        <div id="alert-banner" class="alert-banner hidden">
+            <div class="alert-content">
+                <i class="fas fa-exclamation-triangle"></i>
+                <span id="alert-message"></span>
+                <button onclick="hideAlertBanner()" class="alert-close">&times;</button>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Market Overview -->
+            <section class="market-overview">
+                <h2><i class="fas fa-globe"></i> Market Overview</h2>
+                <div class="overview-cards">
+                    <div class="overview-card">
+                        <div class="card-icon bullish">
+                            <i class="fas fa-arrow-up"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 id="gaining-count">0</h3>
+                            <p>Gaining</p>
+                        </div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon bearish">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 id="losing-count">0</h3>
+                            <p>Losing</p>
+                        </div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon neutral">
+                            <i class="fas fa-minus"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 id="neutral-count">0</h3>
+                            <p>Neutral</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cryptocurrency Prices -->
+            <section class="crypto-prices">
+                <div class="section-header">
+                    <h2><i class="fas fa-coins"></i> Cryptocurrency Prices</h2>
+                    <div class="controls">
+                        <button id="refresh-btn" class="btn btn-primary">
+                            <i class="fas fa-sync-alt"></i> Refresh
+                        </button>
+                        <div class="auto-refresh">
+                            <label>
+                                <input type="checkbox" id="auto-refresh" checked>
+                                Auto-refresh (30s)
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="prices-table-container">
+                    <table class="prices-table">
+                        <thead>
+                            <tr>
+                                <th>Symbol</th>
+                                <th>Name</th>
+                                <th>Price (USD)</th>
+                                <th>24h Change</th>
+                                <th>Volume (24h)</th>
+                                <th>Market Cap</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="prices-table-body">
+                            <tr>
+                                <td colspan="7" class="loading">Loading cryptocurrency data...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Recent Alerts -->
+            <section class="recent-alerts">
+                <h2><i class="fas fa-bell"></i> Recent Alerts</h2>
+                <div id="alerts-container" class="alerts-container">
+                    <div class="loading">Loading alerts...</div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Crypto Monitor Dashboard | Real-time cryptocurrency monitoring</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Try to load Socket.IO, fallback gracefully if not available
+        (function() {
+            var script = document.createElement('script');
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js';
+            script.onerror = function() {
+                console.log('Socket.IO not available, using polling mode');
+            };
+            document.head.appendChild(script);
+        })();
+    </script>
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

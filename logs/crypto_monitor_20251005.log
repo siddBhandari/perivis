@@ -1,0 +1,230 @@
+2025-10-05 07:21:35 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:21:35 - __main__ - INFO - Starting monitoring cycle
+2025-10-05 07:21:35 - database.connection - ERROR - Failed to connect to database: connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+2025-10-05 07:21:35 - database.connection - ERROR - Database health check failed: connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+2025-10-05 07:21:35 - __main__ - ERROR - Database health check failed
+2025-10-05 07:24:51 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:24:51 - __main__ - INFO - Starting monitoring cycle
+2025-10-05 07:24:51 - database.connection - INFO - Database connection established successfully
+2025-10-05 07:24:51 - __main__ - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:24:51 - __main__ - INFO - Price update - BTC: $46757.62 (+3.91%)
+2025-10-05 07:24:51 - __main__ - INFO - Price update - ETH: $2865.47 (-4.48%)
+2025-10-05 07:24:51 - __main__ - INFO - Price update - BNB: $322.25 (+0.70%)
+2025-10-05 07:24:51 - __main__ - INFO - Stored 3 price records
+2025-10-05 07:24:51 - __main__ - INFO - Detected 0 anomalies
+2025-10-05 07:24:51 - __main__ - INFO - Market sentiment: bullish (confidence: 0.33)
+2025-10-05 07:24:51 - __main__ - INFO - Performance - monitoring_cycle: 0.06s (3 records)
+2025-10-05 07:24:51 - __main__ - INFO - Monitoring cycle completed successfully
+2025-10-05 07:24:58 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:24:58 - __main__ - INFO - Starting monitoring cycle
+2025-10-05 07:24:58 - database.connection - INFO - Database connection established successfully
+2025-10-05 07:24:58 - __main__ - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:24:58 - __main__ - INFO - Price update - BTC: $44233.26 (-1.70%)
+2025-10-05 07:24:58 - __main__ - INFO - Price update - ETH: $3007.51 (+0.25%)
+2025-10-05 07:24:58 - __main__ - INFO - Price update - BNB: $314.32 (-1.78%)
+2025-10-05 07:24:58 - __main__ - INFO - Stored 3 price records
+2025-10-05 07:24:58 - utils.logger - ERROR - Unexpected error in anomaly_detection_BTC: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+Traceback (most recent call last):
+  File "/home/ubuntu/sidd-personal/crypto_monitor/crypto_monitor.py", line 151, in _detect_and_store_anomalies
+    anomalies = self.anomaly_detector.detect_anomalies(current_data, historical_data)
+  File "/home/ubuntu/sidd-personal/crypto_monitor/services/anomaly_detector.py", line 46, in detect_anomalies
+    price_anomalies = self._detect_price_anomalies(current_data, df)
+  File "/home/ubuntu/sidd-personal/crypto_monitor/services/anomaly_detector.py", line 73, in _detect_price_anomalies
+    std_price = recent_prices.std()
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/series.py", line 6268, in std
+    return NDFrame.std(self, axis, skipna, ddof, numeric_only, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/generic.py", line 11930, in std
+    return self._stat_function_ddof(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/generic.py", line 11894, in _stat_function_ddof
+    return self._reduce(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/series.py", line 6133, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 944, in nanstd
+    result = np.sqrt(nanvar(values, axis=axis, skipna=skipna, ddof=ddof, mask=mask))
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 85, in _f
+    return f(*args, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 1010, in nanvar
+    sqr = _ensure_numeric((avg - values) ** 2)
+TypeError: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+2025-10-05 07:24:58 - utils.logger - ERROR - Unexpected error in anomaly_detection_ETH: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+Traceback (most recent call last):
+  File "/home/ubuntu/sidd-personal/crypto_monitor/crypto_monitor.py", line 151, in _detect_and_store_anomalies
+    anomalies = self.anomaly_detector.detect_anomalies(current_data, historical_data)
+  File "/home/ubuntu/sidd-personal/crypto_monitor/services/anomaly_detector.py", line 46, in detect_anomalies
+    price_anomalies = self._detect_price_anomalies(current_data, df)
+  File "/home/ubuntu/sidd-personal/crypto_monitor/services/anomaly_detector.py", line 73, in _detect_price_anomalies
+    std_price = recent_prices.std()
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/series.py", line 6268, in std
+    return NDFrame.std(self, axis, skipna, ddof, numeric_only, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/generic.py", line 11930, in std
+    return self._stat_function_ddof(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/generic.py", line 11894, in _stat_function_ddof
+    return self._reduce(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/series.py", line 6133, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 944, in nanstd
+    result = np.sqrt(nanvar(values, axis=axis, skipna=skipna, ddof=ddof, mask=mask))
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 85, in _f
+    return f(*args, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 1010, in nanvar
+    sqr = _ensure_numeric((avg - values) ** 2)
+TypeError: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+2025-10-05 07:24:58 - utils.logger - ERROR - Unexpected error in anomaly_detection_BNB: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+Traceback (most recent call last):
+  File "/home/ubuntu/sidd-personal/crypto_monitor/crypto_monitor.py", line 151, in _detect_and_store_anomalies
+    anomalies = self.anomaly_detector.detect_anomalies(current_data, historical_data)
+  File "/home/ubuntu/sidd-personal/crypto_monitor/services/anomaly_detector.py", line 46, in detect_anomalies
+    price_anomalies = self._detect_price_anomalies(current_data, df)
+  File "/home/ubuntu/sidd-personal/crypto_monitor/services/anomaly_detector.py", line 73, in _detect_price_anomalies
+    std_price = recent_prices.std()
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/series.py", line 6268, in std
+    return NDFrame.std(self, axis, skipna, ddof, numeric_only, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/generic.py", line 11930, in std
+    return self._stat_function_ddof(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/generic.py", line 11894, in _stat_function_ddof
+    return self._reduce(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/series.py", line 6133, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 944, in nanstd
+    result = np.sqrt(nanvar(values, axis=axis, skipna=skipna, ddof=ddof, mask=mask))
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 85, in _f
+    return f(*args, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pandas/core/nanops.py", line 1010, in nanvar
+    sqr = _ensure_numeric((avg - values) ** 2)
+TypeError: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+2025-10-05 07:24:58 - __main__ - INFO - Detected 0 anomalies
+2025-10-05 07:24:58 - __main__ - INFO - Market sentiment: bearish (confidence: 0.33)
+2025-10-05 07:24:58 - __main__ - INFO - Performance - monitoring_cycle: 0.06s (3 records)
+2025-10-05 07:24:58 - __main__ - INFO - Monitoring cycle completed successfully
+2025-10-05 07:26:04 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:26:04 - __main__ - INFO - Starting monitoring cycle
+2025-10-05 07:26:04 - database.connection - INFO - Database connection established successfully
+2025-10-05 07:26:04 - __main__ - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:26:04 - __main__ - INFO - Price update - BTC: $43933.98 (-2.37%)
+2025-10-05 07:26:04 - __main__ - INFO - Price update - ETH: $3044.05 (+1.47%)
+2025-10-05 07:26:04 - __main__ - INFO - Price update - BNB: $306.30 (-4.28%)
+2025-10-05 07:26:04 - __main__ - INFO - Stored 3 price records
+2025-10-05 07:26:04 - __main__ - INFO - Detected 0 anomalies
+2025-10-05 07:26:04 - __main__ - INFO - Market sentiment: bearish (confidence: 0.33)
+2025-10-05 07:26:04 - __main__ - INFO - Performance - monitoring_cycle: 0.07s (3 records)
+2025-10-05 07:26:04 - __main__ - INFO - Monitoring cycle completed successfully
+2025-10-05 07:26:13 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:26:13 - database.connection - INFO - Database connection established successfully
+2025-10-05 07:26:33 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:26:33 - __main__ - INFO - Starting monitoring cycle
+2025-10-05 07:26:33 - database.connection - INFO - Database connection established successfully
+2025-10-05 07:26:34 - services.price_fetcher - ERROR - API connection test failed: 401 Client Error: Unauthorized for url: https://pro-api.coinmarketcap.com/v1/key/info
+2025-10-05 07:26:34 - __main__ - ERROR - API connection test failed
+2025-10-05 07:30:32 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:30:32 - __main__ - INFO - Starting monitoring cycle
+2025-10-05 07:30:32 - database.connection - INFO - Database connection established successfully
+2025-10-05 07:30:32 - services.price_fetcher - INFO - API connection test successful
+2025-10-05 07:30:32 - __main__ - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:30:32 - services.price_fetcher - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for ADA: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for ALGO: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for ATOM: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for AVAX: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for BCH: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for BNB: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for BTC: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for DOGE: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for DOT: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for ETC: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for ETH: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for FIL: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for LINK: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for LTC: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for MATIC: float() argument must be a string or a real number, not 'NoneType'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for SOL: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for TRX: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for UNI: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for XLM: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - ERROR - Error parsing data for XRP: 'price_change_24h'
+2025-10-05 07:30:32 - services.price_fetcher - INFO - Successfully parsed 0 cryptocurrency prices
+2025-10-05 07:30:32 - __main__ - ERROR - Failed to fetch current prices
+2025-10-05 07:32:31 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:32:31 - __main__ - INFO - Starting monitoring cycle
+2025-10-05 07:32:31 - database.connection - INFO - Database connection established successfully
+2025-10-05 07:32:32 - services.price_fetcher - INFO - API connection test successful
+2025-10-05 07:32:32 - __main__ - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:32:32 - services.price_fetcher - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for ADA: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for ALGO: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for ATOM: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for AVAX: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for BCH: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for BNB: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for BTC: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for DOGE: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for DOT: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for ETC: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for ETH: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for FIL: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for LINK: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for LTC: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for MATIC: float() argument must be a string or a real number, not 'NoneType'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for SOL: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for TRX: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for UNI: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for XLM: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - ERROR - Error parsing data for XRP: 'price_change_24h'
+2025-10-05 07:32:32 - services.price_fetcher - INFO - Successfully parsed 0 cryptocurrency prices
+2025-10-05 07:32:32 - __main__ - ERROR - Failed to fetch current prices
+2025-10-05 07:33:17 - __main__ - INFO - Cryptocurrency monitoring system initialized
+2025-10-05 07:33:17 - __main__ - INFO - Starting monitoring cycle
+2025-10-05 07:33:17 - database.connection - INFO - Database connection established successfully
+2025-10-05 07:33:18 - services.price_fetcher - INFO - API connection test successful
+2025-10-05 07:33:18 - __main__ - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:33:18 - services.price_fetcher - INFO - Fetching prices for 20 cryptocurrencies
+2025-10-05 07:33:18 - services.price_fetcher - ERROR - Error parsing data for MATIC: float() argument must be a string or a real number, not 'NoneType'
+2025-10-05 07:33:18 - services.price_fetcher - INFO - Successfully parsed 19 cryptocurrency prices
+2025-10-05 07:33:18 - __main__ - INFO - Price update - ADA: $0.88 (+2.44%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - ALGO: $0.23 (+2.73%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - ATOM: $4.24 (+0.65%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - AVAX: $30.86 (-0.38%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - BCH: $603.07 (+2.00%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - BNB: $1172.93 (+0.19%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - BTC: $124730.27 (+1.89%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - DOGE: $0.26 (+2.97%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - DOT: $4.31 (+0.77%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - ETC: $19.98 (+1.48%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - ETH: $4570.79 (+1.48%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - FIL: $2.38 (+0.71%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - LINK: $22.75 (+2.76%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - LTC: $122.00 (+2.73%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - SOL: $235.79 (+2.74%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - TRX: $0.34 (+0.48%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - UNI: $8.29 (+2.45%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - XLM: $0.41 (+0.65%)
+2025-10-05 07:33:18 - __main__ - INFO - Price update - XRP: $3.05 (+0.69%)
+2025-10-05 07:33:18 - __main__ - INFO - Stored 19 price records
+2025-10-05 07:33:18 - __main__ - WARNING - ANOMALY DETECTED - BNB: price_spike - Severity: critical - Significant price increase of 121.75% detected
+2025-10-05 07:33:18 - __main__ - WARNING - CRITICAL ALERT - BNB: Significant price increase of 121.75% detected (Confidence: 0.49994251884883284)
+2025-10-05 07:33:18 - __main__ - WARNING - ANOMALY DETECTED - BNB: volume_spike - Severity: medium - Significant volume increase of 56.09% detected
+2025-10-05 07:33:18 - __main__ - WARNING - ANOMALY DETECTED - BTC: price_spike - Severity: critical - Significant price increase of 92.15% detected
+2025-10-05 07:33:18 - __main__ - WARNING - CRITICAL ALERT - BTC: Significant price increase of 92.15% detected (Confidence: 0.4997480454421483)
+2025-10-05 07:33:18 - __main__ - WARNING - ANOMALY DETECTED - BTC: volume_spike - Severity: medium - Significant volume increase of 72.92% detected
+2025-10-05 07:33:18 - __main__ - WARNING - ANOMALY DETECTED - ETH: price_spike - Severity: critical - Significant price increase of 35.55% detected
+2025-10-05 07:33:18 - __main__ - WARNING - CRITICAL ALERT - ETH: Significant price increase of 35.55% detected (Confidence: 0.49769373481038)
+2025-10-05 07:33:18 - __main__ - WARNING - ANOMALY DETECTED - ETH: volume_spike - Severity: medium - Significant volume increase of 70.17% detected
+2025-10-05 07:33:18 - __main__ - INFO - Detected 6 anomalies
+2025-10-05 07:33:18 - __main__ - INFO - Market sentiment: bullish (confidence: 0.89)
+2025-10-05 07:33:18 - __main__ - INFO - Performance - monitoring_cycle: 0.61s (19 records)
+2025-10-05 07:33:18 - __main__ - INFO - Monitoring cycle completed successfully
